@@ -73,14 +73,16 @@ Since we were able to run the app locally, it is time we deploy the web applicat
 
 ## Setup Azure Pipeline
 
+1. Goto https://dev.azure.com/ .If you don't already have an organization you will be prompted to make one. Once you've created your Azure DevOps account you can go ahead and create a new project.
 
+2. On the top right and create a New Project
+![pipleine create project](https://user-images.githubusercontent.com/34632633/186412056-470f8a3b-a826-4c92-a27e-ad77a157e092.png)
 
+3. After creating your project, click on it and choose the Pipelines icon on the left side. You will be asked to configure the source of your code. Clicking Github should urge you to link your Github account to your Azure DevOps account, so go ahead and do that.
 
+4. Following the creation of the project, the wizard will guide you through the procedures of choosing your repository, customizing the pipelines YAML file, and checking the YAML file into your repository before deploying your project to the chosen Azure resource. 
 
-
-
-
-
+![azure_pipeline](https://user-images.githubusercontent.com/34632633/186413788-3c7946e8-c059-452d-8814-ec4bf2677b29.png)
 
 
 
