@@ -63,6 +63,7 @@ Since we were able to run the app locally, it is time we deploy the web applicat
 
 4.  You can also verify the deployed application works by browsing to the deployed URL. Go to 
        `https://<Your_unique_app_name>.azurewebsites.net/`
+
    and you should see the same output as in the screenshot below:
 5.  To perform prediction, update the make_predict_azure_app.sh file in your github repo to match the deployed URL:
    `-X POST https://<yourappname>.azurewebsites.net:$PORT/predict`
