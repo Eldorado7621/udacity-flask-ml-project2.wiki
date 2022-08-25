@@ -74,6 +74,8 @@ Since we were able to run the app locally, it is time we deploy the web applicat
    `git pull`
 7. To make prediction use this command `./make_predict_azure_app.sh` . The output should be similar to as shown below
 ![predictn](https://user-images.githubusercontent.com/34632633/186665276-800646cb-a7c0-4137-bd06-dff924eafa7e.png)
+8. If you would to check the logs of your application you can see them using this command should see something like this below. az webapp log tail -g "{resource-group-name}" -n "{app-name}"
+![logfile](https://user-images.githubusercontent.com/34632633/186671171-c07c9b57-b879-48fa-8c55-3fa6e1cfc93a.png)
 
 
 ## Setup Azure Pipeline
