@@ -91,3 +91,5 @@ Since we were able to run the app locally, it is time we deploy the web applicat
 
 ![azure_pipeline](https://user-images.githubusercontent.com/34632633/186413788-3c7946e8-c059-452d-8814-ec4bf2677b29.png)
 
+[Youtube video](https://youtu.be/_byl639KmWg)
+
