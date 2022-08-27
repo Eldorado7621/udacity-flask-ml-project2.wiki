@@ -96,6 +96,13 @@ Since we were able to run the app locally, it is time we deploy the web applicat
 
 ![azure_pipeline](https://user-images.githubusercontent.com/34632633/186413788-3c7946e8-c059-452d-8814-ec4bf2677b29.png)
 
+## Load Tests
+Locust is used to perform load testing on the web app.
+`locust -f locustfile.py --headless -u 20 -r 5 -t 20s`
+In the code above, locust will use 20 users with a spawn rate of 5 users per second and run for 20 seconds:
+![locust2](https://user-images.githubusercontent.com/34632633/187044030-6ceaf031-0d55-4367-bb8c-10e3fbce64fc.png)
+
+
 ## POSSIBLE FUTURE PROJECT IMPROVEMENT
 A list of possible future improvement in the project is as given below:
 * Improvement of the model
