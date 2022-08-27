@@ -98,15 +98,10 @@ Since we were able to run the app locally, it is time we deploy the web applicat
 
 ## POSSIBLE FUTURE PROJECT IMPROVEMENT
 A list of possible future improvement in the project is as given below:
-* Improvement in the model
+* Improvement of the model
+* Adding additional parameters to the predict endpoint
 
 
-Better Tests in the Testing scripts
-Extending the Flask App to have new endpoints
-Adding additional parameters to the predict endpoint
-Type of Housing (Condo, House, Attached or Dettached housing etc.)
-Postal Code or Address to help predict closer housing prices in an area
-Flesh out load testing scenarios
 
 ## Demo
 Here is a link to the demo on [Youtube ](https://youtu.be/_byl639KmWg)
