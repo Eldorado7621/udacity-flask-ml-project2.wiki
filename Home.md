@@ -1,3 +1,7 @@
+## Overview
+As part of the Udacity Azure Devops Nanodegree course, this project entails creating a CI/CD flask web machine learning application. Prediction on house prices can be made with the application. 
+This repo contains step by step instruction on how to set up the application.
+
 ## Project Plan
 For a well structured project plan, a Trello board was used. This makes it easy for stakeholders and engineering team to see the project progress. The links to the Trello board and the Google sheet are as given below:
 
@@ -89,6 +93,18 @@ Since we were able to run the app locally, it is time we deploy the web applicat
 4. Following the creation of the project, the wizard will guide you through the procedures of choosing your repository, customizing the pipelines YAML file, and checking the YAML file into your repository before deploying your project to the chosen Azure resource. 
 
 ![azure_pipeline](https://user-images.githubusercontent.com/34632633/186413788-3c7946e8-c059-452d-8814-ec4bf2677b29.png)
+
+## POSSIBLE FUTURE PROJECT IMPROVEMENT
+A list of possible future improvement in the project is as given below:
+* Improvement in the model
+
+
+Better Tests in the Testing scripts
+Extending the Flask App to have new endpoints
+Adding additional parameters to the predict endpoint
+Type of Housing (Condo, House, Attached or Dettached housing etc.)
+Postal Code or Address to help predict closer housing prices in an area
+Flesh out load testing scenarios
 
 ## Demo
 Here is a link to the demo on [Youtube ](https://youtu.be/_byl639KmWg)
