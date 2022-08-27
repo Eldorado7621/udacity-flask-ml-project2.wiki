@@ -5,7 +5,9 @@ This repo contains step by step instruction on how to set up the application.
 ## Project Plan
 For a well structured project plan, a Trello board was used. This makes it easy for stakeholders and engineering team to see the project progress. The links to the Trello board and the Google sheet are as given below:
 
-* Link to Trello: [Trello Board](https://trello.com/b/PpYFuT5Y/udacity-devops-project-2-flask-ml-app)
+* Link to Trello: [Trello Board](https://trello.com/invite/b/PpYFuT5Y/9ae398f68e3036c3ea4b07170a4e3c79/udacity-devops-project-2-flask-ml-app)
+
+
 
 * Link to Google sheet project plan: [Google Sheet Project Plan](https://docs.google.com/spreadsheets/d/1-pyu9owJATX9E537SLlWJW2QgTuwefiHrezXzbF_lYg/edit?usp=sharing)
 
